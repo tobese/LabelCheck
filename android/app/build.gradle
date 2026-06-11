@@ -77,9 +77,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.productcodescannerrn"
+    namespace "com.labelcheck"
     defaultConfig {
-        applicationId "com.productcodescannerrn"
+        applicationId "com.labelcheck"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

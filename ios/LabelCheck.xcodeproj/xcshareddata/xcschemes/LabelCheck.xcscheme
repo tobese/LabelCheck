@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "ProductCodeScannerRN.app"
-               BlueprintName = "ProductCodeScannerRN"
-               ReferencedContainer = "container:ProductCodeScannerRN.xcodeproj">
+               BuildableName = "LabelCheck.app"
+               BlueprintName = "LabelCheck"
+               ReferencedContainer = "container:LabelCheck.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "ProductCodeScannerRNTests.xctest"
-               BlueprintName = "ProductCodeScannerRNTests"
-               ReferencedContainer = "container:ProductCodeScannerRN.xcodeproj">
+               BuildableName = "LabelCheckTests.xctest"
+               BlueprintName = "LabelCheckTests"
+               ReferencedContainer = "container:LabelCheck.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "ProductCodeScannerRN.app"
-            BlueprintName = "ProductCodeScannerRN"
-            ReferencedContainer = "container:ProductCodeScannerRN.xcodeproj">
+            BuildableName = "LabelCheck.app"
+            BlueprintName = "LabelCheck"
+            ReferencedContainer = "container:LabelCheck.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "ProductCodeScannerRN.app"
-            BlueprintName = "ProductCodeScannerRN"
-            ReferencedContainer = "container:ProductCodeScannerRN.xcodeproj">
+            BuildableName = "LabelCheck.app"
+            BlueprintName = "LabelCheck"
+            ReferencedContainer = "container:LabelCheck.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

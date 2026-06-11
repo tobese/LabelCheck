@@ -1,4 +1,4 @@
-package com.productcodescannerrn
+package com.labelcheck
 
 import android.app.Application
 import com.facebook.react.PackageList

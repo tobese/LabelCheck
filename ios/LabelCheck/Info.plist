@@ -36,7 +36,7 @@
 	<key>NSCameraUsageDescription</key>
 	<string>This app uses the camera to scan product barcodes and QR codes.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
+	<string/>
 	<key>RCTNewArchEnabled</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>
